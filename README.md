@@ -23,11 +23,10 @@ WebX is not a standalone web browser or a search engine. It provides a simple in
 
 🔎 Supported Search Engines
 
-Search Engine| Support
-Google       | ✅
-Bing         | ✅
-DuckDuckGo   | ✅
-Brave Search | ✅
+Google       
+Bing         
+DuckDuckGo   
+Brave Search 
 
 🛠️ Technologies
 
